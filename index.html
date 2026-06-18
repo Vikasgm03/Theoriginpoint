@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Origin Point — Building an Ecosystem of Rural Opportunity</title>
+  <meta name="description" content="The Origin Point is a parent ecosystem building businesses that solve real-world problems and create employment in rural India. Explore the vision, ecosystem, roadmap and support the mission." />
+  <meta name="keywords" content="The Origin Point, rural India, startup ecosystem, Vihara, Origin Bakery, Origin Clothing, social entrepreneurship" />
+  <meta name="author" content="The Origin Point" />
+  <link rel="canonical" href="https://theoriginpoint.example/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="The Origin Point" />
+  <meta property="og:description" content="Building an ecosystem of businesses that create opportunities in rural India." />
+  <meta property="og:locale" content="en_IN" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,900;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Structured data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "The Origin Point",
+    "description": "A parent ecosystem building businesses that create employment opportunities in rural India.",
+    "areaServed": "IN"
+  }
+  </script>
+</head>
+<body>
+  <!-- Progress / origin line -->
+  <div class="scroll-progress" aria-hidden="true"><span id="scrollBar"></span></div>
+
+  <!-- Nav -->
+  <header class="nav" id="nav">
+    <a href="#hero" class="nav__brand">
+      <span class="nav__dot"></span> The Origin Point
+    </a>
+    <nav class="nav__links" aria-label="Primary">
+      <a href="#vision">Vision</a>
+      <a href="#ecosystem">Ecosystem</a>
+      <a href="#roadmap">Roadmap</a>
+      <a href="#funding">Funding</a>
+      <a href="#supporters">Supporters</a>
+      <a href="#support" class="nav__cta">Support</a>
+    </nav>
+    <button class="nav__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="hero">
+    <div class="hero__glow" aria-hidden="true"></div>
+    <div class="hero__inner reveal">
+      <p class="hero__eyebrow">A parent ecosystem · Rural India</p>
+      <h1 class="hero__title">The Origin<span class="hero__title-accent"> Point</span></h1>
+      <p class="hero__subtitle">Building an ecosystem of businesses that create opportunities in rural India.</p>
+      <div class="hero__actions">
+        <a href="#vision" class="btn btn--primary">Explore Vision</a>
+        <a href="#support" class="btn btn--ghost">Support The Mission</a>
+      </div>
+      <div class="hero__scroll" aria-hidden="true">
+        <span></span> Scroll to begin
+      </div>
+    </div>
+  </section>
+
+  <!-- Vision -->
+  <section class="section" id="vision">
+    <div class="container">
+      <p class="eyebrow">01 — The idea</p>
+      <h2 class="section__title">One ecosystem. Many livelihoods.</h2>
+      <div class="vision__grid">
+        <p class="vision__lead">
+          The Origin Point is not a single company. It is a <strong>parent ecosystem</strong> —
+          a roof under which independent businesses grow, share resources, and reinvest into the
+          communities they come from.
+        </p>
+        <div class="glass vision__mission">
+          <h3>Our mission</h3>
+          <p>Build businesses that solve real-world problems and create employment opportunities — starting where opportunity is scarcest, in rural India.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ecosystem -->
+  <section class="section section--alt" id="ecosystem">
+    <div class="container">
+      <p class="eyebrow">02 — The ecosystem</p>
+      <h2 class="section__title">Businesses under The Origin Point</h2>
+      <div class="cards" id="ecosystemCards"></div>
+    </div>
+  </section>
+
+  <!-- Roadmap -->
+  <section class="section" id="roadmap">
+    <div class="container">
+      <p class="eyebrow">03 — The path</p>
+      <h2 class="section__title">A roadmap, year by year</h2>
+      <ol class="roadmap" id="roadmap"></ol>
+    </div>
+  </section>
+
+  <!-- Funding -->
+  <section class="section section--alt" id="funding">
+    <div class="container">
+      <p class="eyebrow">04 — Transparency</p>
+      <h2 class="section__title">Where every rupee goes</h2>
+      <div class="funding">
+        <div class="glass funding__progress">
+          <div class="funding__nums">
+            <div>
+              <span class="funding__label">Raised so far</span>
+              <span class="funding__raised" id="raisedAmount">₹0</span>
+            </div>
+            <div class="funding__goal-wrap">
+              <span class="funding__label">Goal</span>
+              <span class="funding__goal" id="goalAmount">₹20,00,000</span>
+            </div>
+          </div>
+          <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progressBar">
+            <span class="bar__fill" id="barFill"></span>
+          </div>
+          <p class="funding__pct"><span id="progressPct">0</span>% funded</p>
+        </div>
+        <div class="funding__breakdown" id="breakdown"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Supporters -->
+  <section class="section" id="supporters">
+    <div class="container">
+      <p class="eyebrow">05 — The believers</p>
+      <h2 class="section__title">Supporters wall</h2>
+      <p class="section__sub">The people backing the journey before there was anything to see.</p>
+      <div class="supporters" id="supporters"></div>
+    </div>
+  </section>
+
+  <!-- Support -->
+  <section class="section section--alt" id="support">
+    <div class="container">
+      <p class="eyebrow">06 — Join in</p>
+      <h2 class="section__title">Support the mission</h2>
+      <div class="support">
+        <div class="glass support__qr">
+          <div class="qr" id="qrPlaceholder" aria-label="Payment QR code placeholder">
+            <i class="fa-solid fa-qrcode"></i>
+            <span>Scan to contribute</span>
+          </div>
+        </div>
+        <div class="glass support__cta">
+          <h3>Back the journey directly</h3>
+          <p>Every contribution — large or small — turns into equipment, jobs and momentum. Reach out and we'll share the details.</p>
+          <a class="btn btn--whatsapp" id="supportWhatsApp" href="#" target="_blank" rel="noopener">
+            <i class="fa-brands fa-whatsapp"></i> Message on WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Founder story -->
+  <section class="section founder" id="founder">
+    <div class="container founder__inner">
+      <p class="eyebrow">07 — The founder</p>
+      <h2 class="section__title">Every great journey starts somewhere</h2>
+      <div class="founder__story glass">
+        <p>It started with a simple frustration: opportunity in India is not spread evenly. In the village,
+          talent is everywhere — work is not.</p>
+        <p>The Origin Point is one young entrepreneur's answer. Instead of chasing a single idea, the plan is to
+          build <strong>many businesses under one ecosystem</strong> — a bakery, a rural commerce platform, a
+          clothing brand — each one solving a real problem and each one creating jobs close to home.</p>
+        <p>No outside playbook. No shortcuts. Just a point of origin, and the patience to build outward from it,
+          one venture at a time.</p>
+        <p class="founder__sign">— Vikas, Founder</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section section--alt" id="contact">
+    <div class="container">
+      <p class="eyebrow">08 — Reach out</p>
+      <h2 class="section__title">Let's talk</h2>
+      <div class="contact">
+        <a class="contact__card glass" id="contactWhatsApp" href="#" target="_blank" rel="noopener">
+          <i class="fa-brands fa-whatsapp"></i>
+          <span>WhatsApp</span>
+          <small>Quick reply</small>
+        </a>
+        <a class="contact__card glass" href="https://instagram.com" target="_blank" rel="noopener">
+          <i class="fa-brands fa-instagram"></i>
+          <span>Instagram</span>
+          <small>Follow the build</small>
+        </a>
+        <a class="contact__card glass" href="mailto:hello@theoriginpoint.in">
+          <i class="fa-solid fa-envelope"></i>
+          <span>Email</span>
+          <small>hello@theoriginpoint.in</small>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span class="footer__brand"><span class="nav__dot"></span> The Origin Point</span>
+      <p>Every great journey starts somewhere.</p>
+      <small>© <span id="year"></span> The Origin Point. Built in India.</small>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
